@@ -16,8 +16,8 @@
     "path": "device/xiaomi/zorn",
     "revision": "82ce086ca60d816bc88687adf4471e3809deb146"
   },
-  "platform": "sm8750",
-  "lunch": "twrp_sm8750-bp2a-eng",
-  "product": "sm8750",
+  "platform": "sm8650",
+  "lunch": "twrp_zorn-eng",
+  "product": "sm8650",
   "build_jobs": 4
 }
