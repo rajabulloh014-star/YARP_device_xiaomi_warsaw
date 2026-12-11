@@ -12,9 +12,9 @@
   ],
   "device": {
     "name": "android_device_xiaomi_zorn_TWRP",
-    "url": "https://github.com/Kyuofox/android_device_xiaomi_zorn_TWRP.git",
+    "url": "https://github.com/rajabulloh014-star/android_device_xiaomi_zorn_TWRP",
     "path": "device/xiaomi/zorn",
-    "revision": "82ce086ca60d816bc88687adf4471e3809deb146"
+    "revision": "cedbee8f625db8dc29eb99023c332a031d09fb43"
   },
   "platform": "sm8650",
   "lunch": "twrp_zorn-eng",
