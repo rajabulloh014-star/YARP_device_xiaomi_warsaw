@@ -11,7 +11,7 @@
     {"name": "android_external_libwebm", "path": "external/libwebm", "revision": "99fcd14602ba76998d086b602f29a243e1d5c835"}
   ],
   "device": {
-    "name": "https://github.com/Kyuofox/android_device_xiaomi_zorn_TWRP",
+    "name": "android_device_xiaomi_zorn_TWRP",
     "url": "https://github.com/Kyuofox/android_device_xiaomi_zorn_TWRP.git",
     "path": "device/xiaomi/zorn",
     "revision": "82ce086ca60d816bc88687adf4471e3809deb146"
